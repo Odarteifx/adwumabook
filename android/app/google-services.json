@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "628256274841",
+    "project_id": "adwumabook",
+    "storage_bucket": "adwumabook.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628256274841:android:c39c8be3c635bbfabb7b08",
+        "android_client_info": {
+          "package_name": "com.example.adwumabook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEv3dF2j0QJo39hR3N9Z4Skoqji8wHYSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
