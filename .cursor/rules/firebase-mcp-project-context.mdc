@@ -1,0 +1,37 @@
+---
+description: Keep Firebase MCP aligned to current workspace project
+alwaysApply: true
+---
+
+# Firebase MCP Project Context
+
+Before using any `user-firebase` MCP tool, align MCP environment to the current workspace.
+
+## Required preflight
+
+1. Read local Firebase mapping from `firebase.json`.
+2. Run `firebase_update_environment` with:
+   - `project_dir`: current workspace path
+   - `active_project`: project ID from `firebase.json`
+3. Run `firebase_get_environment` and verify:
+   - `Project Directory` equals current workspace
+   - `Active Project ID` equals expected project ID
+
+If verification fails, do not run other Firebase MCP mutations until environment is corrected.
+
+## Tool-call shape
+
+Pass mutable parameters inside the `arguments` object for `CallMcpTool`.
+
+Example:
+
+```json
+{
+  "server": "user-firebase",
+  "toolName": "firebase_update_environment",
+  "arguments": {
+    "project_dir": "/workspace/path",
+    "active_project": "project-id"
+  }
+}
+```
